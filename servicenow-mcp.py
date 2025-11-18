@@ -82,8 +82,7 @@ class IncidentUpdate(BaseModel):
             raise ValueError("Cannot be an empty string")
         return v
 
-    class Config:
-        use_enum_values = True
+    model_config = {"use_enum_values": True}
         
 class QueryOptions(BaseModel):
     """Options for querying ServiceNow records"""
